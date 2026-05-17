@@ -3,3 +3,7 @@ npm-debug.log*
 .DS_Store
 .env
 *.tgz
+
+# Claude Code local files
+.claude/
+CLAUDE.md
