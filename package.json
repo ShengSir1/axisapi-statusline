@@ -1,6 +1,6 @@
 {
   "name": "@axisapi/statusline",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "AxisAPI statusline for Claude Code, with CCSwitch provider detection.",
   "type": "module",
   "bin": {
@@ -34,6 +34,14 @@
     "cli"
   ],
   "author": "AxisAPI",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShengSir1/axisapi-statusline.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ShengSir1/axisapi-statusline/issues"
+  },
+  "homepage": "https://github.com/ShengSir1/axisapi-statusline#readme",
   "license": "MIT",
   "dependencies": {
     "commander": "^12.1.0",
