@@ -1,0 +1,42 @@
+{
+  "name": "@axisapi/statusline",
+  "version": "0.1.1",
+  "description": "AxisAPI statusline for Claude Code, with CCSwitch provider detection.",
+  "type": "module",
+  "bin": {
+    "axisapi-statusline": "bin/axisapi-statusline.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/axisapi-statusline.js",
+    "init": "node ./bin/axisapi-statusline.js init",
+    "doctor": "node ./bin/axisapi-statusline.js doctor",
+    "sync": "node ./bin/axisapi-statusline.js sync",
+    "check": "node ./scripts/check.cjs",
+    "pack:dry": "npm pack --dry-run"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "claude-code",
+    "statusline",
+    "ccswitch",
+    "axisapi",
+    "cli"
+  ],
+  "author": "AxisAPI",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "sql.js": "^1.13.0"
+  }
+}
